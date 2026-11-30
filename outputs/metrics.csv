@@ -1,0 +1,11 @@
+protocol,model,mae,rmse,days_scored
+one_shot_1990,Persistence,3.324,3.992,365
+one_shot_1990,Seasonal naive,2.867,3.651,365
+one_shot_1990,Holt-Winters,3.762,4.471,365
+one_shot_1990,Ridge regression,2.343,2.982,365
+one_shot_1990,NLinear,3.035,3.76,365
+refreshed_every_7_days,Persistence,2.479,3.177,364
+refreshed_every_7_days,Seasonal naive,2.874,3.656,364
+refreshed_every_7_days,Holt-Winters,2.557,3.228,364
+refreshed_every_7_days,Ridge regression,2.14,2.765,364
+refreshed_every_7_days,NLinear,2.255,2.9,364

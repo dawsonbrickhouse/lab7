@@ -1,0 +1,95 @@
+{
+  "library": "darts",
+  "n_observations_raw": 3650,
+  "n_observations_regular": 3652,
+  "interpolated_dates": [
+    "1984-12-31",
+    "1988-12-31"
+  ],
+  "train_start": "1981-01-01",
+  "train_end": "1989-12-31",
+  "test_start": "1990-01-01",
+  "test_end": "1990-12-31",
+  "train_length": 3287,
+  "test_length": 365,
+  "convergence": {
+    "Persistence": "fitted",
+    "Seasonal naive": "fitted",
+    "Holt-Winters": "Optimization failed to converge. Check mle_retvals.",
+    "Ridge regression": "fitted",
+    "NLinear": "fitted"
+  },
+  "seasonal_naive_refresh_max_abs_diff_c": 0.0,
+  "metrics": [
+    {
+      "protocol": "one_shot_1990",
+      "model": "Persistence",
+      "mae": 3.324,
+      "rmse": 3.992,
+      "days_scored": 365
+    },
+    {
+      "protocol": "one_shot_1990",
+      "model": "Seasonal naive",
+      "mae": 2.867,
+      "rmse": 3.651,
+      "days_scored": 365
+    },
+    {
+      "protocol": "one_shot_1990",
+      "model": "Holt-Winters",
+      "mae": 3.762,
+      "rmse": 4.471,
+      "days_scored": 365
+    },
+    {
+      "protocol": "one_shot_1990",
+      "model": "Ridge regression",
+      "mae": 2.343,
+      "rmse": 2.982,
+      "days_scored": 365
+    },
+    {
+      "protocol": "one_shot_1990",
+      "model": "NLinear",
+      "mae": 3.035,
+      "rmse": 3.76,
+      "days_scored": 365
+    },
+    {
+      "protocol": "refreshed_every_7_days",
+      "model": "Persistence",
+      "mae": 2.479,
+      "rmse": 3.177,
+      "days_scored": 364
+    },
+    {
+      "protocol": "refreshed_every_7_days",
+      "model": "Seasonal naive",
+      "mae": 2.874,
+      "rmse": 3.656,
+      "days_scored": 364
+    },
+    {
+      "protocol": "refreshed_every_7_days",
+      "model": "Holt-Winters",
+      "mae": 2.557,
+      "rmse": 3.228,
+      "days_scored": 364
+    },
+    {
+      "protocol": "refreshed_every_7_days",
+      "model": "Ridge regression",
+      "mae": 2.14,
+      "rmse": 2.765,
+      "days_scored": 364
+    },
+    {
+      "protocol": "refreshed_every_7_days",
+      "model": "NLinear",
+      "mae": 2.255,
+      "rmse": 2.9,
+      "days_scored": 364
+    }
+  ]
+}
