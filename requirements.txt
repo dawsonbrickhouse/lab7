@@ -1,0 +1,12 @@
+# Install a CPU build of PyTorch before this file, so pip does not replace it
+# with a CUDA wheel:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+#
+# pandas is pinned below 3. Darts 0.48.1 raises TypeError on a daily index
+# under pandas 3.1 when it divides a Timedelta by a Day offset.
+darts[torch]==0.48.1
+pandas==2.2.3
+numpy==2.5.5
+matplotlib==3.11.2
+scikit-learn==1.9.1
+fpdf2==2.9.0
